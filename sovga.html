@@ -95,17 +95,6 @@
       phone: form.querySelector('[name=phone]').value.trim(),
       want_info: form.querySelector('[name=want_info]:checked').value
     };
-    /* Google Sheets: "Vebinar sovg'a — lidlar" (Google Forms orqali) */
-    var p = new URLSearchParams();
-    p.append('entry.1403515182', data.name);
-    p.append('entry.1527765716', data.phone);
-    p.append('entry.956925282', data.want_info === 'yes' ? 'Ha' : "Yo'q");
-    fetch('https://docs.google.com/forms/d/e/1FAIpQLSdc2JnwdOpCgPxuMoTFoQbxkcOexDeMqVzUKFbjjYY8Y2Bnrw/formResponse', {
-      method: 'POST', mode: 'no-cors', keepalive: true,
-      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-      body: p.toString()
-    }).catch(function(){});
-
     var btn = form.querySelector('button');
     btn.disabled = true; btn.textContent = 'Юборилмоқда…';
 
