@@ -4,13 +4,13 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>Вебинар қатнашчилари учун совғалар — Собир Саид</title>
-<meta name="description" content="Уйда бажариш мумкин бўлган енгил машқлар, табиий рецептлар ва овқатланиш бўйича қўшимча маълумотлар." />
+<meta name="description" content="Уй шароитида бажариш мумкин бўлган енгил машқлар, табиий рецептлар ва овқатланиш бўйича маълумотлар." />
 <meta name="robots" content="noindex" />
 <meta name="theme-color" content="#ffffff" />
 
 <style>
   :root{
-    --bg:#ffffff;--mint:#d9f2e8;--green:#1a8a4f;--green-strong:#127040;--green-ink:#0f3d24;
+    --bg:#ffffff;--mint:#d9f2e8;--green:#1a8a4f;--green-ink:#0f3d24;
     --ink:#182420;--muted:#5d6f66;--line:#e0ebe4;--maxw:520px;
   }
   *{box-sizing:border-box;margin:0;padding:0}
@@ -19,29 +19,25 @@
     font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
     color:var(--ink);background:var(--bg);line-height:1.45;font-size:16px;-webkit-font-smoothing:antialiased;
   }
-  .page{max-width:var(--maxw);margin:0 auto;padding:24px 20px 8px}
-  h1{font-size:1.5rem;line-height:1.28;font-weight:700;letter-spacing:-0.01em;margin-bottom:10px}
-  h1 span{color:var(--green-strong)}
-  .sub{font-size:1rem;color:var(--muted);margin-bottom:18px}
-  .hero{display:block;width:100%;max-width:440px;height:auto;margin:0 auto 22px;border-radius:16px;background:var(--mint)}
+  .page{max-width:var(--maxw);margin:0 auto;padding:28px 20px 8px}
+  h1{font-size:1.35rem;line-height:1.3;font-weight:700;letter-spacing:-0.01em;margin-bottom:18px}
+  .hero{display:block;width:100%;max-width:440px;height:auto;aspect-ratio:1/.82;object-fit:cover;object-position:top;margin:0 auto 18px;border-radius:16px;background:var(--mint)}
 
   .formwrap{background:var(--green-ink);border-radius:18px;padding:20px 18px;color:#fff}
-  .formwrap h3{font-size:1.12rem;font-weight:700;margin-bottom:14px}
+  .formwrap h2{font-size:1.15rem;font-weight:700;margin-bottom:14px;text-align:center}
   form{display:grid;gap:10px}
-  input[type=text],input[type=tel]{
+  input[type=text],input[type=tel],select{
     width:100%;font-size:1rem;padding:14px;border-radius:11px;border:1px solid var(--line);background:#fff;color:var(--ink);
+    font-family:inherit;
   }
-  input:focus{outline:2px solid var(--green);outline-offset:1px}
-  fieldset{border:none;margin-top:4px}
-  legend{font-size:.98rem;font-weight:600;margin-bottom:8px}
-  .opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-  .opts label{
-    display:flex;align-items:center;justify-content:center;gap:8px;padding:13px;border-radius:11px;
-    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.3);cursor:pointer;font-weight:600;
+  select{
+    -webkit-appearance:none;appearance:none;padding-right:40px;cursor:pointer;
+    background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%235d6f66' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center;
   }
-  .opts input{width:18px;height:18px;accent-color:#fff}
-  .opts label:has(input:checked){background:#fff;color:var(--green-ink)}
-  .opts label:has(input:checked) input{accent-color:var(--green)}
+  select:invalid{color:#8a948f}
+  select option{color:var(--ink)}
+  input:focus,select:focus{outline:2px solid var(--green);outline-offset:1px}
+  label.q{font-size:.98rem;font-weight:600;margin-top:4px}
   form button{
     margin-top:4px;width:100%;background:#fff;color:var(--green-ink);font-weight:800;font-size:1.04rem;
     padding:15px 16px;border-radius:11px;border:none;cursor:pointer;
@@ -51,29 +47,27 @@
 
   footer{padding:22px;text-align:center}
   footer p{font-size:.76rem;color:var(--muted)}
-  @media(min-width:640px){h1{font-size:1.8rem}}
+  @media(min-width:640px){h1{font-size:1.6rem}}
 </style>
 </head>
 <body>
 
 <main class="page">
-  <h1>Вебинар қатнашчилари учун <span>совғалар</span></h1>
-  <p class="sub">Уй шароитида бажариш мумкин бўлган енгил машқлар, табиий рецептлар ва овқатланиш бўйича қўшимча маълумотлар.</p>
+  <h1>Уй шароитида бажариш мумкин бўлган енгил машқлар, табиий рецептлар ва овқатланиш бўйича маълумотлар олиш учун анкетани тўлдиринг</h1>
 
   <img class="hero" src="speaker.jpg" width="900" height="958" alt="Собир Саид" />
 
   <div class="formwrap">
-    <h3>Совғаларни олиш</h3>
+    <h2>Анкета</h2>
     <form id="giftForm">
       <input type="text" name="name" placeholder="Исмингиз" autocomplete="name" maxlength="100" required />
       <input type="tel" name="phone" placeholder="Телефон рақамингиз" autocomplete="tel" minlength="7" maxlength="30" required />
-      <fieldset>
-        <legend>Сизга ArgonaCaps ҳақида маълумот керакми?</legend>
-        <div class="opts">
-          <label><input type="radio" name="want_info" value="yes" required /> Ҳа</label>
-          <label><input type="radio" name="want_info" value="no" /> Йўқ</label>
-        </div>
-      </fieldset>
+      <label class="q" for="want_info">Сизга ArgonaCaps маҳсулоти ҳақида маълумот керакми?</label>
+      <select id="want_info" name="want_info" required>
+        <option value="" disabled selected>Танланг</option>
+        <option value="Ha">Ҳа</option>
+        <option value="Yo'q">Йўқ</option>
+      </select>
       <button type="submit">Юбориш</button>
     </form>
   </div>
@@ -86,24 +80,24 @@
 <script>
   document.getElementById('yr').textContent = new Date().getFullYear();
 
-  /* Lead -> /api/order (Telegram guruh), keyin rahmat sahifasiga */
+  /* Lead -> Google Sheets "Vebinar sovg'a — lidlar" (Google Forms orqali), keyin rahmat sahifasi */
   var form = document.getElementById('giftForm');
   form.addEventListener('submit', function(e){
     e.preventDefault();
-    var data = {
-      name: form.querySelector('[name=name]').value.trim(),
-      phone: form.querySelector('[name=phone]').value.trim(),
-      want_info: form.querySelector('[name=want_info]:checked').value
-    };
+    var p = new URLSearchParams();
+    p.append('entry.1403515182', form.querySelector('[name=name]').value.trim());
+    p.append('entry.1527765716', form.querySelector('[name=phone]').value.trim());
+    p.append('entry.956925282', form.querySelector('[name=want_info]').value);
+
     var btn = form.querySelector('button');
     btn.disabled = true; btn.textContent = 'Юборилмоқда…';
 
     var go = function(){ window.location.href = '/sovga-rahmat'; };
-    var guard = setTimeout(go, 4000); /* server sekin bo'lsa ham foydalanuvchi kutib qolmasin */
-    fetch('/api/order', {
-      method: 'POST', keepalive: true,
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(data)
+    var guard = setTimeout(go, 4000); /* Google sekin bo'lsa ham foydalanuvchi kutib qolmasin */
+    fetch('https://docs.google.com/forms/d/e/1FAIpQLSdc2JnwdOpCgPxuMoTFoQbxkcOexDeMqVzUKFbjjYY8Y2Bnrw/formResponse', {
+      method: 'POST', mode: 'no-cors', keepalive: true,
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: p.toString()
     }).catch(function(){}).then(function(){ clearTimeout(guard); go(); });
   });
 </script>
