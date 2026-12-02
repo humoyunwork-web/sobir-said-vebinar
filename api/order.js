@@ -33,7 +33,11 @@ module.exports = async (req, res) => {
     return res.status(400).json({ ok: false, error: 'phone majburiy' });
   }
 
-  const text = '📩 ArgonaCaps — yangi so\'rov\nIsm: ' + (name || '—') + '\nTelefon: ' + phone;
+  // /sovga sahifasi want_info ('yes'|'no') yuboradi; /buyurtma yubormaydi.
+  const info = { yes: 'Ha', no: 'Yo\'q' }[body.want_info];
+  const text = info
+    ? '🎁 Vebinar sovg\'a — yangi lid\nIsm: ' + (name || '—') + '\nTelefon: ' + phone + '\nArgonaCaps haqida ma\'lumot kerakmi: ' + info
+    : '📩 ArgonaCaps — yangi so\'rov\nIsm: ' + (name || '—') + '\nTelefon: ' + phone;
 
   try {
     const r = await fetch(TG_API + token + '/sendMessage', {
