@@ -1,7 +1,8 @@
 {
   "cleanUrls": true,
   "redirects": [
-    { "source": "/", "has": [{ "type": "host", "value": "argonacaps.vercel.app" }], "destination": "/argonacaps", "permanent": false }
+    { "source": "/", "has": [{ "type": "host", "value": "argonacaps.vercel.app" }], "destination": "/argonacaps", "permanent": false },
+    { "source": "/", "has": [{ "type": "host", "value": "argonsovga.vercel.app" }], "destination": "/sovga", "permanent": false }
   ],
   "rewrites": [
     { "source": "/argonacaps", "destination": "/buyurtma" },
